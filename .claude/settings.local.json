@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(composer install *)",
+      "Bash(npm install *)",
+      "Bash(php artisan *)",
+      "Bash(npm start *)",
+      "Bash(taskkill /F /IM node.exe)",
+      "PowerShell(Stop-Process *)",
+      "PowerShell(netstat *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
